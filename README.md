@@ -24,6 +24,7 @@ const users = await db
 ## faq
 
 1. why not [`@soapbox/kysely-deno-sqlite`](https://jsr.io/@soapbox/kysely-deno-sqlite)?
-   - it's outdated, and uses Kysely from NPM instead of JSR. i'd contribute, but i don't like the code structure, or Soapbox as a whole, really.
+   - it's outdated, and uses Kysely from NPM instead of JSR. i'd contribute, but i don't like the code
+     structure, or Soapbox as a whole, really.
 2. will this support \[insert SQLite library here\]?
    - probably not. i like `@db/sqlite`, and there's currently nothing faster than it.
